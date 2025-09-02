@@ -1,0 +1,6 @@
+clips
+numpy
+scipy
+scikit-fuzzy
+networkx
+packaging
